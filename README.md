@@ -37,8 +37,6 @@ It contains sections for **Domains, Projects, Team, Achievements, Tech Tuesday P
 |-------------|------------------|---------------|
 | ![Team](Screenshots/team.jpg) | ![Drawer](Screenshots/drawer.jpg) | ![Splash](Screenshots/splash.jpg) |
 
-> ⚠ To display images on GitHub, place screenshots inside a folder named **`/screenshots`** in the project root.
-
 ---
 
 ## ▶ How to Run
