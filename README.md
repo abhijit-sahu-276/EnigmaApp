@@ -31,11 +31,11 @@ It contains sections for **Domains, Projects, Team, Achievements, Tech Tuesday P
 
 | Home Screen | Domains                             | Blog Section |
 |------------|-------------------------------------|--------------|
-| ![Home](screenshots/home.jpg) | ![Domains](screenshots/domains.jpg) | ![Blog](screenshots/blog.jpg) |
+| ![Home](Screenshots/home.jpg) | ![Domains](Screenshots/domains.jpg) | ![Blog](Screenshots/blog.jpg) |
 
 | Team Section | Navigation Drawer | Splash Screen |
 |-------------|------------------|---------------|
-| ![Team](screenshots/team.jpg) | ![Drawer](screenshots/drawer.jpg) | ![Splash](screenshots/splash.jpg) |
+| ![Team](Screenshots/team.jpg) | ![Drawer](Screenshots/drawer.jpg) | ![Splash](Screenshots/splash.jpg) |
 
 > ⚠ To display images on GitHub, place screenshots inside a folder named **`/screenshots`** in the project root.
 
