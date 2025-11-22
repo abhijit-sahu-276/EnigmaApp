@@ -31,7 +31,7 @@ It contains sections for **Domains, Projects, Team, Achievements, Tech Tuesday P
 
 | Home Screen | Domains                             | Blog Section |
 |------------|-------------------------------------|--------------|
-| ![Home](Screenshots/home.jpg) | ![Domains](Screenshots/domains.jpg) | ![Blog](Screenshots/blog.jpg) |
+| ![Home](Screenshots/home.jpg) | ![Domains](Screenshots/domains.jpg) | ![Blog](Screenshots/blogs.jpg) |
 
 | Team Section | Navigation Drawer | Splash Screen |
 |-------------|------------------|---------------|
