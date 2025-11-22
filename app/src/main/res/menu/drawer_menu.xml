@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/nav_home"
+            android:title="Home"
+            android:icon="@drawable/ic_home" />
+
+        <item
+            android:id="@+id/nav_domains"
+            android:title="Domains"
+            android:icon="@drawable/ic_code" />
+
+        <item
+            android:id="@+id/nav_projects"
+            android:title="Projects"
+            android:icon="@drawable/ic_project" />
+
+        <item
+            android:id="@+id/nav_team"
+            android:title="Team"
+            android:icon="@drawable/ic_team" />
+
+        <item
+            android:id="@+id/nav_achievements"
+            android:title="Achievements"
+            android:icon="@drawable/ic_star" />
+
+    </group>
+</menu>
+
